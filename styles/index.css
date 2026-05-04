@@ -184,26 +184,40 @@ h2 {
 /* Tarjetas de imagen */
 .tarjeta-proyecto {
   position: relative;
-  width: 590px;
-  height: 330px;
+  width: 100%;
   overflow: hidden;
 }
 
 .tarjeta-proyecto img {
   width: 100%;
-  height: 100%;
+  aspect-ratio: 16/9;
   object-fit: cover;
   display: block;
+}
+
+.tarjeta-degradado {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.8), transparent);
+}
+
+.proyecto-imagen {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }
 
 /* Tarjetas de texto */
 .proyecto-info {
   background: #111;
-  width: 590px;
-  height: 340px;
+  width: 100%;
+  aspect-ratio: 16/9;
   padding: 30px;
   margin-top: 0;
-  position: relative; /* Importante para el posicionamiento absoluto */
+  position: relative;
 }
 
 .proyecto-info h3 {
@@ -216,7 +230,6 @@ h2 {
   font-size: 14px;
 }
 
-/* Enlaces posicionados en la esquina inferior izquierda */
 .proyecto-links {
   position: absolute;
   bottom: 30px;
@@ -284,7 +297,23 @@ h2 {
   color: #7c5cff;
 }
 
+@media screen and (max-width: 1023px) {
+  .contenedor-proyectos {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media screen and (max-width: 1000px) {
+  body {
+    margin: 0 40px;
+  }
+}
+
 @media screen and (max-width: 767px) {
+  body {
+    margin: 0 20px; /* Aún más pequeño para móviles */
+  }
+
   .header__bar {
     flex-direction: column;
     align-items: center;
@@ -322,5 +351,48 @@ h2 {
     width: 100%;
     height: 280px;
     object-fit: cover;
+  }
+}
+
+@media screen and (max-width: 320px) {
+  body {
+    margin: 0 10px;
+  }
+
+  .header__bar-main {
+    font-size: 32px;
+    line-height: 1.2;
+  }
+
+  h2 {
+    font-size: 24px;
+    line-height: 1.3;
+  }
+
+  .contenedor-proyectos {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .proyecto-info {
+    padding: 15px;
+  }
+
+  .proyecto-info h3 {
+    font-size: 18px;
+    margin-bottom: 8px;
+  }
+
+  p {
+    font-size: 16px;
+    line-height: 1.4;
+  }
+
+  .proyecto-info p {
+    font-size: 12px;
+  }
+
+  .social-links {
+    gap: 20px;
   }
 }
