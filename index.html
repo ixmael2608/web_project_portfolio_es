@@ -4,48 +4,52 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="./styles/index.css" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Noto+Serif:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
       rel="stylesheet"
-    />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Noto+Serif:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
-      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
     />
     <title>Portafolio de Ismael</title>
   </head>
+
   <body>
     <header class="header__bar">
-      <h1 class="header__bar-main">Ismael Valdez</h1>
-      <img src="" alt="profiel picture" class="profiel__picture" />
-      <p class="header__bar-text">
-        Desarrolladora web junior con experiencia práctica creando interfaces
-        limpias y responsivas con HTML, CSS, JavaScript y React, así como
-        implementando lógica básica de back-end. Ha trabajado en proyectos
-        formativos que siguen procesos reales de desarrollo, usando Git, GitHub
-        y Figma. Disfruta colaborar en equipo, mantener un código claro y
-        resolver problemas de forma estructurada. Motivada por seguir
-        aprendiendo, asumir nuevos retos y aprovechar oportunidades para crecer
-        como desarrolladora.
-      </p>
-      <nav class="nav">
-        <ul class="nav__links">
-          <li>
-            <a href="" class="nav__links-cv">Descargar CV</a>
-          </li>
-          <li>
-            <a href="" class="nav__links-github">Enlace a GitHub</a>
-          </li>
-          <li>
-            <a href="" class="nav__links-contacto">Hablemos</a>
-          </li>
-        </ul>
-      </nav>
+      <div class="header__bar-info">
+        <h1 class="header__bar-main">
+          Ismael <br />
+          Valdez
+        </h1>
+
+        <p class="header__bar-maintext">
+          Desarrollador Full-Stack Junior | HTML, CSS, JavaScript, React,
+          Node.js
+        </p>
+
+        <p class="header__bar-text">
+          Desarrollador web junior con experiencia práctica creando interfaces
+          limpias y responsivas con HTML, CSS, JavaScript y React, así como
+          implementando lógica básica de back-end. Ha trabajado en proyectos
+          formativos que siguen procesos reales de desarrollo, usando Git,
+          GitHub y Figma.
+        </p>
+
+        <nav class="nav">
+          <ul class="nav__links">
+            <li><a href="#">Descargar CV</a></li>
+            <li>
+              <a href="https://github.com/ixmael2608" target="_blank">GitHub</a>
+            </li>
+            <li><a href="#contact">Hablemos</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <img
+        src="./images/Rectangle 1.png"
+        alt="profile picture"
+        class="profile__picture"
+      />
     </header>
+
     <main>
       <section class="habilidades">
         <h2 class="habilidades__tex">Habilidades y herramientas</h2>
@@ -58,60 +62,90 @@
           <img src="./icons/ico_chatgpt.png" alt="icon Chatgpt" />
         </div>
       </section>
+
       <section id="proyectos">
         <h2>Proyectos destacados</h2>
+
         <div class="contenedor-proyectos">
+          <!-- Imagen 1 -->
           <div class="tarjeta-proyecto">
             <img
               src="./images/proyecto_cafeteria.png"
-              alt="proyecto cafeteria"
+              alt="Proyecto cafetería"
             />
+            <div class="proyecto-links">
+              <img src="./icons/ico_html.png" alt="logo HTML" />
+              <img src="./icons/ico_css.png" alt="logo CSS" />
+            </div>
           </div>
+
+          <!-- Imagen 2 -->
           <div class="tarjeta-proyecto">
-            <img src="./images/proyecto_js.png" alt="proyecto js" />
+            <img src="./images/proyecto_js.png" alt="Proyecto JS" />
+            <div class="proyecto-links">
+              <img src="./icons/ico_js.svg" alt="logo JS" />
+              <img src="./icons/icon_react.png" alt="logo React" />
+            </div>
           </div>
-          <div class="tarjeta-proyecto">
-            <h2>Página web de una cafetería</h2>
+
+          <!-- Texto 1 -->
+          <div class="proyecto-info">
+            <h3>Página web de una cafetería</h3>
             <p>
               Desarrollo de una landing page responsiva para una cafetería
               siguiendo un brief de diseño. Incluye estructura semántica,
-              maquetación con Flexbox, creación de secciones nuevas y un
-              formulario de contacto funcional.Logro: Implementé desde cero el
-              diseño completo de la página, organicé el proyecto con buenas
-              prácticas y publiqué la versión final utilizando GitHub Pages.
+              Flexbox, creación de secciones nuevas y buenas prácticas.
             </p>
+            <div class="proyecto-links">
+              <a href="#">Demo en vivo</a>
+              <a
+                href="https://github.com/ixmael2608/web_project_coffeeshop_es.git"
+                target="_blank"
+              >
+                GitHub
+              </a>
+            </div>
           </div>
-          <div class="tarjeta-proyecto">
-            <h2>Mi Proyecto</h2>
-            <p>Descripción del proyecto</p>
+
+          <!-- Texto 2 -->
+          <div class="proyecto-info">
+            <h3>Mi proyecto</h3>
+            <p>Descripción del proyecto (Próximamente)</p>
+
+            <div class="proyecto-links">
+              <a href="#">Demo en vivo</a>
+              <a
+                href="https://github.com/ixmael2608/web_project_coffeeshop_es.git"
+                target="_blank"
+              >
+                GitHub
+              </a>
+            </div>
           </div>
         </div>
       </section>
     </main>
+
+    <!-- ===== FOOTER ===== -->
     <footer id="contact">
       <h2>Contacto</h2>
       <p>ixmael.vami@gmail.com</p>
+
       <div class="social-links">
-        <a
-          href="https://facebook.com/tuperfil"
-          target="_blank"
-          aria-label="Facebook"
-        >
+        <a href="https://facebook.com/ixmael.vami" target="_blank">
           <i class="fab fa-facebook"></i>
         </a>
-        <a
-          href="https://instagram.com/tuperfil"
-          target="_blank"
-          aria-label="Instagram"
-        >
+
+        <a href="https://instagram.com/elixmael" target="_blank">
           <i class="fab fa-instagram"></i>
         </a>
-        <a
-          href="https://linkedin.com/in/tuperfil"
-          target="_blank"
-          aria-label="LinkedIn"
-        >
+
+        <a href="#" target="_blank">
           <i class="fab fa-linkedin"></i>
+        </a>
+
+        <a href="https://github.com/ixmael2608" target="_blank">
+          <i class="fab fa-github"></i>
         </a>
       </div>
     </footer>
